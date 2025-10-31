@@ -1,4 +1,4 @@
-# Project: The Last Samurai Path
+# Project: The Last knight Path
 
 ## 1. Project Summary
 
